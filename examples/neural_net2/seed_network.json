@@ -1,0 +1,111 @@
+{
+  "connections": 19,
+  "fitness1": 0.0945,
+  "fitness2": 1.7976931348623157E+308,
+  "hidden_layer": [
+    {
+      "bias": 0.4,
+      "hidden_connections": [
+        [
+          0,
+          0.7
+        ],
+        [
+          1,
+          -0.8
+        ],
+        [
+          2,
+          1.1
+        ],
+        [
+          3,
+          -0.4
+        ]
+      ],
+      "input_connections": [
+        [
+          1,
+          0.2
+        ],
+        [
+          3,
+          -0.7
+        ]
+      ]
+    },
+    {
+      "bias": 0.6,
+      "hidden_connections": [
+        [
+          0,
+          -1.1
+        ],
+        [
+          1,
+          0.4
+        ],
+        [
+          2,
+          -0.1
+        ],
+        [
+          3,
+          -5.1
+        ]
+      ],
+      "input_connections": []
+    },
+    {
+      "bias": 0.6,
+      "hidden_connections": [
+        [
+          0,
+          -0.6
+        ],
+        [
+          1,
+          -1.0
+        ],
+        [
+          2,
+          0.5
+        ]
+      ],
+      "input_connections": [
+      ]
+    },
+    {
+      "bias": -1.1,
+      "hidden_connections": [
+        [
+          0,
+          1.3
+        ],
+        [
+          2,
+          -4.9
+        ],
+        [
+          3,
+          3.8
+        ]
+      ],
+      "input_connections": [
+        [
+          1,
+          -0.4
+        ],
+        [
+          2,
+          0.5
+        ],
+        [
+          3,
+          1.3
+        ]
+      ]
+    }
+  ],
+  "neurons": 4
+}

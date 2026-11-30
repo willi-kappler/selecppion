@@ -27,7 +27,7 @@ SEConfiguration::SEConfiguration():
     server_population_size(10),
     se_server_log_file(""),
     se_server_log_level(""),
-    se_initial_file(""),
+    initial_file(""),
 
     // Node configuration:
     node_population_size(10),
@@ -106,8 +106,8 @@ SEConfiguration::SEConfiguration():
         se_config.se_server_log_level = json_config["se_server_log_level"].get<std::string>();
     }
 
-    if (json_config.contains("se_initial_file")) {
-        se_config.se_initial_file = json_config["se_initial_file"].get<std::string>();
+    if (json_config.contains("initial_file")) {
+        se_config.initial_file = json_config["initial_file"].get<std::string>();
     }
 
     // Node settings:

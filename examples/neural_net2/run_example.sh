@@ -6,60 +6,30 @@ run_1() {
     # Start 6 nodes:
     $EXECUTABLE --prefix "1_1_" -i 10000 -m 1 -t 1 &
     sleep 1
-    $EXECUTABLE --prefix "2_1_r_" -i 10000 -m 1 -t 1 -r &
+    $EXECUTABLE --prefix "2_1_b_" -i 10000 -m 1 -t 1 -b 10 &
     sleep 1
-    $EXECUTABLE --prefix "3_1_b_" -i 10000 -m 1 -t 1 -b 5 &
+    $EXECUTABLE --prefix "3_1_b_" -i 10000 -m 1 -t 1 -b 20 &
     sleep 1
-    $EXECUTABLE --prefix "4_1_b_" -i 10000 -m 1 -t 1 -b 10 &
+    $EXECUTABLE --prefix "4_1_b_" -i 10000 -m 1 -t 1 -b 30 &
     sleep 1
-    $EXECUTABLE --prefix "5_1_b_" -i 10000 -m 1 -t 1 -b 15 &
+    $EXECUTABLE --prefix "5_1_b_" -i 10000 -m 1 -t 1 -b 40 &
     sleep 1
-    $EXECUTABLE --prefix "6_1_b_" -i 10000 -m 1 -t 1 -b 20 &
+    $EXECUTABLE --prefix "6_1_r_" -i 10000 -m 1 -t 1 -r &
 }
 
 run_2() {
     # Start 6 nodes:
-    $EXECUTABLE --prefix "1_01_r_" -i 10000 -m 1 -t 1 -r &
+    $EXECUTABLE --prefix "1_1_" -i 10000 -m 1 -t 1 &
     sleep 1
-    $EXECUTABLE --prefix "2_01_" -i 10000 -m 1 -t 1 &
+    $EXECUTABLE --prefix "2_1_b_" -i 10000 -m 1 -t 1 -b 10 &
     sleep 1
-    $EXECUTABLE --prefix "3_08_" -i 10000 -m 1 -t 8 &
+    $EXECUTABLE --prefix "3_1_b_" -i 10000 -m 1 -t 1 -b 20 &
     sleep 1
-    $EXECUTABLE --prefix "4_13_" --poffset 5 -i 10000 -m 1 -t 13 &
+    $EXECUTABLE --prefix "4_1_b_" -i 10000 -m 1 -t 1 -b 30 &
     sleep 1
-    $EXECUTABLE --prefix "5_13_" --poffset 10 -i 10000 -m 1 -t 13 &
+    $EXECUTABLE --prefix "5_1_b_" -i 10000 -m 1 -t 1 -b 40 &
     sleep 1
-    $EXECUTABLE --prefix "6_13_" --poffset 15 -i 10000 -m 1 -t 13 &
-}
-
-run_3() {
-    # Start 6 nodes:
-    $EXECUTABLE --prefix "1_13_" --poffset 5 -i 10000 -m 1 -t 13 &
-    sleep 1
-    $EXECUTABLE --prefix "2_13_" --poffset 10 -i 10000 -m 1 -t 13 &
-    sleep 1
-    $EXECUTABLE --prefix "3_13_" --poffset 15 -i 10000 -m 1 -t 13 &
-    sleep 1
-    $EXECUTABLE --prefix "4_14_" --poffset 5 -i 10000 -m 1 -t 14 &
-    sleep 1
-    $EXECUTABLE --prefix "5_14_" --poffset 10 -i 10000 -m 1 -t 14 &
-    sleep 1
-    $EXECUTABLE --prefix "6_14_" --poffset 15 -i 10000 -m 1 -t 14 &
-}
-
-run_4() {
-    # Start 6 nodes:
-    $EXECUTABLE --prefix "1_1_r_" -i 10000 -m 1 -t 1 -r &
-    sleep 1
-    $EXECUTABLE --prefix "2_1_r_" -i 10000 -m 1 -t 1 -r &
-    sleep 1
-    $EXECUTABLE --prefix "3_1_r_" -i 10000 -m 1 -t 1 -r &
-    sleep 1
-    $EXECUTABLE --prefix "4_1_r_" -i 10000 -m 1 -t 1 -r &
-    sleep 1
-    $EXECUTABLE --prefix "5_1_r_" -i 10000 -m 1 -t 1 -r &
-    sleep 1
-    $EXECUTABLE --prefix "6_1_" -i 10000 -m 1 -t 1 &
+    $EXECUTABLE --prefix "6_1_r_" -i 10000 -m 1 -t 1 -r &
 }
 
 # Start the server:

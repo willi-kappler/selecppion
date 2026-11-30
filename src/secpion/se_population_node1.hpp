@@ -44,7 +44,7 @@ class SEPopulationNode1: public NCNodeDataProcessor {
 
             population.se_logger->info("Population type 1.");
             population.se_logger->info("Clone population and mutate individuals in place. Then sort population by fitness.");
-            population.se_logger->info("The worst individuals are overwritten.");
+            population.se_logger->info("The worst upper half of the individuals are overwritten.");
         }
 
         void nc_init([[maybe_unused]] std::vector<uint8_t> data, NCNodeID node_id) override {

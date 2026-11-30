@@ -14,6 +14,7 @@
     "se_server_log_level": "debug",
     "se_node_log_file": "example_node",
     "se_node_log_level": "debug",
+    "initial_file": "seed_network.json",
     "nc_server_log_file": "nc_server",
     "nc_server_log_level": "debug",
     "nc_node_log_file": "nc_node",
@@ -30,6 +31,6 @@
     "user_config": {
         "new_node_prob": 10,
         "new_connection_prob": 10,
-        "max_network_size": 10
+        "max_network_size": 4
     }
 }

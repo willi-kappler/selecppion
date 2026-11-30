@@ -83,8 +83,28 @@ class SEServerDP: public NCServerDataProcessor {
                 throw SEConfigurationException(fmt::format("Unknown log level: {}", se_config.se_server_log_level).c_str());
             }
 
-            if (se_config.se_initial_file.size() > 0) {
+            if (se_config.initial_file.size() > 0) {
                 // TODO: load file and use individual->se_from_span_u8(file_content);
+                std::ifstream file(se_config.initial_file, std::ios::binary);
+
+                if (!file) {
+                    throw std::runtime_error("Failed to open file: " + se_config.initial_file);
+                }
+
+                const auto size = std::filesystem::file_size(se_config.initial_file);
+                std::vector<std::uint8_t> buffer(size);
+
+                if (size > 0) {
+                    file.read(reinterpret_cast<char*>(buffer.data()), static_cast<std::streamsize>(size));
+                    if (!file) {
+                        throw std::runtime_error("Failed to read complete file: " + se_config.initial_file);
+                    }
+                }
+
+                individual.se_from_span_u8(buffer);
+                individual.se_calculate_fitness1();
+                individual.se_calculate_fitness2();
+                se_logger->info("Loaded individual from initial file, fitness1: {}, fitness2: {}", individual.fitness1, individual.fitness2);
             }
 
             se_fill_population(individual);

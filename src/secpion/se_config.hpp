@@ -33,7 +33,7 @@ class SEConfiguration {
         uint32_t server_population_size;
         std::string se_server_log_file;
         std::string se_server_log_level;
-        std::string se_initial_file;
+        std::string initial_file;
 
         // Node configuration:
         uint32_t node_population_size;
